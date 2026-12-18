@@ -1,0 +1,6 @@
+{
+  "name": "Tebak Peran di Chat",
+  "description": "Game deduksi peran dan latihan paguneman undak-usuk basa Sunda untuk pembelajaran kelas 10 SMA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
